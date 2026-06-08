@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Todo List</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Todo List</h1>
+
+    <div class="input-row">
+      <input
+        type="text"
+        id="task-input"
+        placeholder="Add a new task..."
+        autocomplete="off"
+      />
+      <button id="add-btn">Add</button>
+    </div>
+
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="active">Active</button>
+      <button class="filter-btn" data-filter="completed">Completed</button>
+    </div>
+
+    <ul id="task-list"></ul>
+
+    <div id="empty-state" class="empty-state hidden">
+      <p>No tasks here. Add one above!</p>
+    </div>
+
+    <div class="footer">
+      <span id="task-count"></span>
+      <button id="clear-completed-btn" class="link-btn hidden">Clear completed</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
